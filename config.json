@@ -1,0 +1,9 @@
+{
+  "categories": {
+    "Images": [".jpg", ".jpeg", ".png", ".gif"],
+    "PDFs": [".pdf"],
+    "Videos": [".mp4", ".mov"],
+    "Documents": [".txt", ".docx", ".xlsx"]
+  },
+  "category_names": ["Images", "PDFs", "Documents", "Videos", "Others"]
+}
